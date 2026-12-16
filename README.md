@@ -101,6 +101,7 @@
 * [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) - Obsidian Markdown, Bases, JSON Canvas, CLI и работа с базой знаний.
 * [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - более короткие и action-first ответы: следующий шаг сначала, нумерованные действия и минимум отвлечений.
 * [Nanako0129/sepia](https://github.com/Nanako0129/sepia) - помогает писать, диагностировать и перерабатывать художественные и профессиональные тексты, уменьшая типичные признаки AI-generated prose; поддерживает отдельные workflows для release notes, PR и issue replies, postmortems, tickets и технических статей.
+* [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 5 Agent Skills (`SKILL.md`) для медицинского Q&A, разбора лабораторных анализов (HbA1c, CKD-EPI 2021 eGFR, FIB-4, липиды, единицы СИ), планирования питания по критериям ВОЗ для АТР и навигации по справочнику здоровья на 15 языках (включая `locales/ru`) с zero-auth Remote MCP-сервером (`https://healthvietnam.com/mcp`, `CC BY 4.0`, не для диагностики).
 
 ### Маркетинг и большие коллекции
 
