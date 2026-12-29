@@ -101,6 +101,8 @@
 * [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) - Obsidian Markdown, Bases, JSON Canvas, CLI и работа с базой знаний.
 * [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - более короткие и action-first ответы: следующий шаг сначала, нумерованные действия и минимум отвлечений.
 * [Nanako0129/sepia](https://github.com/Nanako0129/sepia) - помогает писать, диагностировать и перерабатывать художественные и профессиональные тексты, уменьшая типичные признаки AI-generated prose; поддерживает отдельные workflows для release notes, PR и issue replies, postmortems, tickets и технических статей.
+* [mpdata-dev/ozon-wildberries-skills](https://github.com/mpdata-dev/ozon-wildberries-skills) - помогает продавцу на Ozon и Wildberries проверить цены конкурентов, место в поиске и жалобы в отзывах.
+* [mpdata-dev/wb-ozon-seller-analyst](https://github.com/mpdata-dev/wb-ozon-seller-analyst) - по данным кабинета продавца находит товар, на котором упали заказы, и подсказывает, что проверить.
 
 ### Маркетинг и большие коллекции
 
